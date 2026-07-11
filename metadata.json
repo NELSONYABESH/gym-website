@@ -1,0 +1,6 @@
+{
+  "name": "Apex Athletics",
+  "description": "APEX ATHLETICS premium fitness gym landing page and lead manager with fully integrated dynamic Supabase admin panel, BMI calculator, programs, plans, and custom announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
